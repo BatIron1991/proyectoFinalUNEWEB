@@ -1,0 +1,46 @@
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: lightblue;
+    border: 3px solid black;
+}
+header>h1{
+    margin-left: 20px;
+}
+header>a{
+    margin-left: 100px;
+    border: 1px solid black ;
+    text-decoration: none;
+    color: black;
+    background-color: lightgray;
+    
+}
+main{
+    display: flex;
+}
+hr{
+    border: 2px solid black ;
+}
+aside{
+    width: 200%;
+    height: 20%;
+    box-sizing: border-box;
+    margin-right: 20px;
+}
+img{
+    border-radius: 10%;
+    max-width: 100%;
+    height: auto;
+   
+}
+
+section{
+    border: 5px solid black;
+}
+
+button{
+    width: 40%;
+    height: 10%;
+    margin-left: 250px;
+}
