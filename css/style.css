@@ -37,8 +37,8 @@ img{
 
 section{
     border: 5px solid black;
+    margin: auto;
 }
-
 button{
     width: 40%;
     height: 10%;
